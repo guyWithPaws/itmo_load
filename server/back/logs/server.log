@@ -1,0 +1,1070 @@
+17-09-2025 at 22:35:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf0dec50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:35:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a638db4e550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:35:52 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b2e1f510>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:35:56 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc37e2d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:00 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef63150>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:04 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a638db4cb50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:08 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d447e910>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:12 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc37d9d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:12 | ERROR | s3_saver.py:175 - Ошибка при сохранении результатов об stanks: Connect timeout on endpoint URL: "http://172.16.15.100:9010/airesults/results/stank_2025-09-17%2022%3A31%3A00.908163_Manual.parquet"
+17-09-2025 at 22:36:13 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 22:36:14 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 22:36:15 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 22:36:16 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdeba10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:17 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 22:36:18 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 22:36:19 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 22:36:20 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 22:36:20 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcac56d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:25 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca96610>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:29 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca15c50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:33 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7ef90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:37 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca962d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:41 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca97310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:45 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcac7990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:49 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf3d77d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4c110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:36:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d415a850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda00e10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:05 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca95c90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:09 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca15890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:13 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4d5d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:17 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda01890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:21 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda033d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:25 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4ebd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:29 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4c9d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:33 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda001d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:37 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcac4910>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:41 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4ce90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:46 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf1887d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:50 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7fcd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:54 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b38f2e90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:37:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4d150>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7f150>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:06 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca94bd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca95cd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4fb50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4d550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:22 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda02850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:26 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcac7810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:30 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b06e5710>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:34 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda00510>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:38 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bec9cb10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:42 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca95090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:46 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4d6d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:50 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4f350>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:54 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca96f10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:38:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca97190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4ca50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:07 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda006d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:11 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcac6bd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7ca50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda022d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:23 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca97390>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef62b90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcac4850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4c310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:39 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bec9cd90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:43 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcac59d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:47 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcac5f50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:51 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda02750>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:55 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca96910>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:39:59 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7eed0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:03 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca17790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:07 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcab7dd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:11 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd5dfb50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4d590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7e2d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:24 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcab5110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:28 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcab7050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:32 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca16350>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:36 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7fa90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:40 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcab4450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda01f90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7c2d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:52 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4e250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:40:56 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda01010>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:00 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcab6bd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:04 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4c990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:08 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7f410>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:12 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcab7390>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:16 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda01b50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:20 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca7ced0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:24 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda4ee50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:28 | ERROR | s3_saver.py:157 - Ошибка при сохранении результатов об engines: Connect timeout on endpoint URL: "http://172.16.15.100:9010/airesults/results/engine_20250917_223620_engine1.parquet"
+17-09-2025 at 22:41:29 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bde777d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:33 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc337650>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:37 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4c6010>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:41 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3adbd90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:45 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bde75950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:49 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27e490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bceb9e90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:41:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b1b0cf90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afd3d250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:05 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afd3d750>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:09 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc337310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:13 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc3341d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:17 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27e250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:21 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27cdd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:25 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3ad83d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:30 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc3373d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:34 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcebbf90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:38 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bde74250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:42 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4c7990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:46 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc336090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:50 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bde75cd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:54 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be86f110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:42:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27de50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc337850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:06 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be86f090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3adb6d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcebbf50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca16090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:22 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be86e590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:26 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27c5d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:30 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bde74050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:34 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc334fd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:38 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27ee50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:42 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4c4910>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:46 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc335190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:51 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afd3ff10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:55 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4c48d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:43:59 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bceba990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:03 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bde76690>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:07 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc337890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:11 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4c5fd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27e3d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bde77c90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:23 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afd3c550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4c4e90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bceb9650>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3ada910>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:39 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be86f050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:43 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcebb5d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:47 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4c4b90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:51 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc334dd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:55 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be84b690>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:44:59 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27ed50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:03 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afd3d110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:08 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4c5190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:12 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4c4610>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:16 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27ced0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:20 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27ef10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:24 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc337f50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:28 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bcebaed0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:32 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27c290>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:36 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27f890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:40 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bceba990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afd3e250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27e290>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:52 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be849790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:45:56 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afd3df10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:00 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be86eb10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:04 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc335190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:08 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be84ac10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:12 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be86e010>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:16 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be86e9d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:20 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc336a90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:24 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be84bd90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:29 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be86d1d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:33 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27fc10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:35 | ERROR | s3_saver.py:157 - Ошибка при сохранении результатов об engines: Connect timeout on endpoint URL: "http://172.16.15.100:9010/airesults/results/engine_20250917_224129_engine1.parquet"
+17-09-2025 at 22:46:35 | ERROR | s3_saver.py:157 - Ошибка при сохранении результатов об engines: Invalid endpoint: 
+17-09-2025 at 22:46:37 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf160550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:41 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf5018d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:45 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddf390>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:49 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdac690>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddd0d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:46:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf1630d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97c150>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:05 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddfd90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:09 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf160350>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:13 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddca50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:17 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5df9810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:21 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf293490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:25 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf293ad0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:29 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afc13a50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:33 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97e250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:37 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5df93d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:41 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf290650>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:45 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afc10ad0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:50 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97fe50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:54 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf290550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:47:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdad110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afc12410>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:06 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97cc50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5df8890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdaefd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdde810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:22 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdde710>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:26 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5df91d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:30 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5df8d90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:34 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddd7d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:38 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afc10050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:42 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf292410>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:46 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf291e50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:50 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf160150>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:54 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97e190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:48:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf293850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5df9ad0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:07 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf163010>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:11 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf163190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdacd90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf290d90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:23 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf1608d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97f550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf292c50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afd3e4d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:39 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97c050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:43 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf1635d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:47 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdaf350>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:51 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdadd90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:55 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afc13dd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:49:59 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf500590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:03 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdacf90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:07 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdddb90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:11 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf293c50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5dfbb50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddf350>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:24 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3ad0b90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:28 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97e510>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:32 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdadb50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:36 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddd050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:40 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdde950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97ced0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf27df10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:52 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddcc10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:50:56 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd314510>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:00 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3ad10d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:04 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97cf10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:08 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddf850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:12 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afc12990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:16 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf2914d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:20 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf291e50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:24 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5dfa7d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:28 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5df8490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:32 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf503590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:36 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf503190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:40 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5dfa6d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:45 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddc890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:45 | ERROR | s3_saver.py:157 - Ошибка при сохранении результатов об engines: Connect timeout on endpoint URL: "http://172.16.15.100:9010/airesults/results/engine_20250917_224635_engine1.parquet"
+17-09-2025 at 22:51:49 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3ae81d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd9f7810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:51:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7e290>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd991a50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:05 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7ec90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:09 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3ae9090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:13 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd9f54d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:17 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd993810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:21 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3af4810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:25 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aea890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:29 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd992d50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:33 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd993290>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:37 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5df8590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:41 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7f450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:45 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aebe10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:49 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd990250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aefe50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:52:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7e9d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd993190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:06 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd949810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda3bf90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7dbd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aeb810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:22 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd949490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:26 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd993910>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:30 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a55e90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:34 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3ae93d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:38 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf1639d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:42 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd991390>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:46 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a3fa50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:50 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7ce90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:54 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aefc90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:53:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd9f53d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd9f7f90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:06 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd94b290>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd949bd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd991690>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd991ad0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:23 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aed390>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd94bc10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aeb450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd993a90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:39 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7e110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:43 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7eb90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:47 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aed8d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:51 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aeded0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:55 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd948490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:54:59 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7f7d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:03 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aeabd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:07 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd9927d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:11 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3af4b10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd9485d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aef750>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:23 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bca14ad0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7fed0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7d290>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:36 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd993910>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:40 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3ae80d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3af4950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7cf90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:52 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef63690>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:55:56 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b2e85a90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:00 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afddd1d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:04 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bda3b310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:08 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd9f68d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:12 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdded10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:16 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aed090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:20 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd951b90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:24 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afdafa10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:28 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be493710>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:32 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd953bd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:36 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97c790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:40 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd993850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7cfd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd952790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aea490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aedc50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:56:59 | ERROR | s3_saver.py:175 - Ошибка при сохранении результатов об stanks: Connect timeout on endpoint URL: "http://172.16.15.100:9010/airesults/results/stank_2025-09-17%2022%3A51%3A45.897336_stank1.parquet"
+17-09-2025 at 22:57:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef24fd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:05 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38cb90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:09 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38edd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:13 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4191790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:17 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef278d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:21 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38ff50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:25 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a545d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:29 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4192790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:33 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf53f7d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:37 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d41933d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:41 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38ddd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:45 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef274d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:49 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4ce550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38da50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:57:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38cc10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4cfa10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:05 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4cfb10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d44d6a50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d44d7750>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4cc590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:22 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf53c450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:26 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d44d5cd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:30 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38fe10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:34 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf53e210>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:38 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4191690>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:42 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef26e10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:46 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38c090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:50 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4ce790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:54 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf53f150>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:58:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef275d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38d150>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:06 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4cfad0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a638db94650>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38ddd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63beccf910>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:22 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a638db94a90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4191310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38c550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d44d6e10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:39 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4190210>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:43 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4191050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:47 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63becce750>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:51 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d6e8b610>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:55 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a638db94bd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 22:59:59 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38e890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:03 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63beccdd50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:07 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef246d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:11 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38de90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5d3c310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef27950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:23 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63becced90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5d3c910>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38c190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d44d5e10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:39 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d6e8b610>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a638db96150>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5d3cb90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:52 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4192cd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:00:56 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf4cd450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:00 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5d3d450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:04 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5d3e890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:08 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d44d5850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:12 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d44d5450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:16 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5d3cb90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:20 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf53cf90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:24 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4192590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:28 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d41923d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:32 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a638db94b10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:36 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d6e8b1d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:40 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef27d50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4192790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aecb50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:52 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf53dcd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:01:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4192190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4193450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:05 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf53d190>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:09 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d5d3c250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:10 | ERROR | s3_saver.py:175 - Ошибка при сохранении результатов об stanks: Connect timeout on endpoint URL: "http://172.16.15.100:9010/airesults/results/stank_2025-09-17%2022%3A57%3A00.209450_stank2.parquet"
+17-09-2025 at 23:02:13 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1d4d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:17 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4395d50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:21 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d43970d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:25 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc55ded0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:29 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1d750>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:33 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4395e90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:37 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4397450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:41 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa7610>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:45 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa7950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:49 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd481110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4396390>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:02:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1c4d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc55eed0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:06 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd483f50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b2698890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1e5d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1f050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:22 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9de4d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:26 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4396990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:30 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bea46750>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:34 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1c610>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:38 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d43966d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:42 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4394e50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:46 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1cd50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:50 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa5690>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:54 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4395310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:03:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9dd9d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b269a050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:06 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b2699090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc55f250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4397110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bef25a50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:23 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b269af90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4397010>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3a7d750>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bea45990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:39 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b269a6d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:43 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9de050>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:47 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9dea10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:51 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bea46110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:55 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b2699f50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:04:59 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9dd750>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:03 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d44d4b10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:07 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b2699d90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:11 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9df3d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc55dd10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc55c790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:23 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9de650>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9df550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc55f950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa75d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:40 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9dc950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1e110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa6c90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:52 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa7b10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:05:56 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bea45b10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:00 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b269a410>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:04 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bc55f4d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:08 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa7950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:12 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d6e78810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:16 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4394550>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:20 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9dcb90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:24 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd97d950>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:28 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bea47cd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:32 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bea44f50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:36 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63beccd5d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:40 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa73d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1f650>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b269b450>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa6b10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:06:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa6890>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bea456d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:05 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38fd90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:09 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa7090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:13 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa4250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:17 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bea443d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:21 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b269b290>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:24 | ERROR | s3_saver.py:175 - Ошибка при сохранении результатов об stanks: Connect timeout on endpoint URL: "http://172.16.15.100:9010/airesults/results/stank_2025-09-17%2023%3A02%3A10.903918_Manual.parquet"
+17-09-2025 at 23:07:25 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d4191490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:25 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 23:07:26 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 23:07:27 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 23:07:29 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 23:07:29 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b2670790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:30 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 23:07:31 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 23:07:32 | ERROR | utils.py:31 - Error fetching status from Bad engine 1
+17-09-2025 at 23:07:33 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf1889d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:37 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bed7cb10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:41 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf36e5d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:45 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24e6d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:49 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63beff0510>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:53 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d422e310>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:07:57 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24ce50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:01 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf36d1d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:05 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d422f390>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d6e00590>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf36e510>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be8d8350>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:22 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d422fdd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:26 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d422f6d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:30 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf36c510>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:34 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf36e110>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:38 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf1886d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:42 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d422c0d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:46 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf36f2d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:50 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24c9d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:54 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d422f490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:08:58 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bd38f850>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:02 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24d3d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:06 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24cd90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:10 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf188490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:14 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63b3aecc50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:18 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24ef90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:22 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24e790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:26 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf18a790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63afc8ef50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24e3d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:39 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24db90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:43 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf18ae90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:47 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d412ee90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:51 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24f710>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:55 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63beff3810>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:09:59 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf189410>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:03 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf18b090>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:07 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d422e990>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:11 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf3ed4d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:15 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bdaa5dd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:19 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf24e4d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:23 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf3ee5d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:27 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf36e010>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:31 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63d7787d90>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:35 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bce1da50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:39 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bed7db10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:44 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63beff1490>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:48 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63be9df4d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:52 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf3edcd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:10:56 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bed7edd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:11:00 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bed7f650>: Failed to establish a new connection: [Errno 111] Connection refused'))
+17-09-2025 at 23:11:04 | ERROR | server_API.py:84 - Can't connect to client 127.0.0.2:1212
+ error: HTTPConnectionPool(host='127.0.0.2', port=1212): Max retries exceeded with url: /sync_engines (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7a63bf36d150>: Failed to establish a new connection: [Errno 111] Connection refused'))

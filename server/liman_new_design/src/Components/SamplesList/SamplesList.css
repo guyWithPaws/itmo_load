@@ -1,0 +1,237 @@
+.table {
+    width: 100%;
+}
+
+.table-head {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.table-row {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    width: 100%;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.table-row > div {
+    width: 200px;
+}
+
+.group-button {
+    width: 200px;
+    background: transparent;
+    color: white;
+    padding: 5px;
+    font-size: 1.6rem;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 3rem;
+    margin-top: 3rem;
+}
+
+.group {
+    border-bottom: white solid 3px;
+    padding: 1rem;
+}
+
+.group-key {
+    border-bottom: rgb(255, 160, 122) solid 2px;
+}
+
+
+.trainForm {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: left;
+    margin-top: 1rem;
+}
+
+.trainInputsContainer {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: 1rem;
+}
+
+
+.registerButton {
+    width: 60%;
+    padding: 10px;
+    border-radius: 5rem;
+}
+
+.registerButton {
+    display: block;
+    line-height: 40px;
+    font-family: sans-serif;
+    text-decoration: none;
+    color: #2b343c;
+    border: 2px solid #2b343c;
+    letter-spacing: 2px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    transition: all .35s;
+}
+
+.registerButton span {
+    position: relative;
+    z-index: 2;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.registerButton:after {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: rgb(255, 160, 122);
+    transition: all .35s;
+}
+
+.registerButton:hover {
+    color: #fff;
+}
+
+.registerButton:hover:after {
+    width: 100%;
+}
+
+.trainInput {
+    color: white;
+    border: none;
+    border-bottom: 3px solid #ddd;
+    padding: 10px 0;
+    margin-bottom: .5rem;
+    font-size: 1.1rem;
+    outline: none;
+    transition: border-color 0.3s ease, transform 0.2s ease;
+    background-color: transparent;
+    width: 100%;
+}
+
+.input:focus {
+    border-color: rgb(255, 160, 122);
+    transform: translateY(-2px);
+}
+
+.SamplesList {
+    overflow-y: auto;
+    width: 100%;
+    padding-left: 15px;
+}
+
+.SamplesList > .data-loader{
+    display: none;
+}
+
+.SamplesList-not-loaded > .main_container {
+    display: none;
+}
+
+.SamplesList-not-loaded {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    /*overflow-x: hidden;*/
+    z-index: 1;
+}
+
+
+
+.data-loader {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    gap: 20px;
+}
+
+.train_button {
+    width: 22%;
+    margin-bottom: 1rem;
+    margin-left: 1rem;
+}
+
+.model_buttons {
+    width: 100%;
+    display: flex;
+    gap: 300px;
+}
+
+
+.containter_lbl {
+    border: 1px solid rgb(255, 160, 122);
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+.data-loader > .loader-container {
+    height: 50px;
+}
+
+.load-status {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.load-progress-bar {
+    height: 40px;
+    width: 60%;
+    color: var(--primary-color);
+}
+
+#load-progress-bar {
+    color: var(--primary-color);
+}
+
+#load-progress-bar::-webkit-progress-value {
+    color: var(--primary-color);
+}
+
+#load-progress-bar::-moz-progress-bar {
+    color: var(--primary-color);
+}
+
+#load-progress-bar {
+    appearance: none;
+    height: 40px;
+    border: none;
+    background-color: #eee;
+    border-radius: 20px;
+}
+
+#load-progress-bar::-webkit-progress-bar {
+    background-color: #eee;
+    border-radius: 5px;
+}
+
+#load-progress-bar::-webkit-progress-value {
+    background-color: var(--primary-color);
+    border-radius: 5px;
+}
+
+#load-progress-bar::-moz-progress-bar {
+    background-color: var(--primary-color);
+    border-radius: 10px;
+}
+
+#load-progress-bar::-ms-fill {
+    background-color: var(--primary-color);
+    border-radius: 10px;
+}

@@ -1,0 +1,52 @@
+.create-stanks-page {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 25px;
+}
+
+.stanks-form {
+    width: 100%;
+    padding: 20px;
+    border: 2px solid rgb(255, 160, 122);
+    border-radius: 10px;
+    font-size: 1.2rem;
+    align-self: center;
+    vertical-align: center;
+    color: white;
+    box-sizing: border-box;
+}
+
+.stanks-form select > option {
+    color: white;
+    width: 50%;
+    margin-left: 20px;
+}
+
+.stanks-form select > option {
+    color: white;
+    width: 50%;
+    margin-left: 20px;
+    outline: none;
+}
+
+.stanks-form select > option:checked {
+    color: rgb(255, 160, 122);
+    font-weight: bold;
+    background: none;
+}
+
+.stanks-form select {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.create-machine-button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.create-machine-button > button {
+    width: 80%;
+}

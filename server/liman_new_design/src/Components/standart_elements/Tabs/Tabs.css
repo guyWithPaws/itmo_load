@@ -1,0 +1,68 @@
+div > span {
+    font-size: 20px;
+}
+
+.Tabs {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.folders-container {
+    display: grid;
+}
+
+.tab-active {
+    background: #f5947d !important;
+    color: #0d0d0d !important;
+}
+
+.folders {
+    display: flex;
+    flex-direction: column;
+}
+
+.folders-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    overflow-y: auto;
+    max-height: 100px;
+    width: 400px;
+}
+
+.folders-container > input {
+    width: 90%;
+    padding: 10px;
+    margin: 0;
+     box-sizing: border-box;
+    font-size: 16px;
+}
+
+.folders-control {
+    margin-top: 10px;
+    width: 60%;
+}
+
+.folders-control > input {
+    width: 100%;
+    margin-left: 0;
+}
+
+.tabs-control {
+    display: flex;
+    width: 80%;
+    margin-top: 20px;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tab_name_input {
+    width: 100%;
+    margin-left: 0;
+}
+
+.tabs-buttons {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

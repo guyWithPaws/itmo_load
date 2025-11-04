@@ -1,0 +1,500 @@
+18-08-2025 at 13:02:07 | ERROR | EngineUnitList.py:37 - Load engines failed
+18-08-2025 at 13:11:39 | ERROR | EngineUnitList.py:37 - Load engines failed
+18-08-2025 at 13:16:16 | ERROR | client_API.py:167 - Error processing engine Двигатель 11111: Could not connect to the endpoint URL: "http://172.16.15.100:9010/rawdata?list-type=2&prefix=59%2F60%2F61%2F62%2Fmp15%2F&delimiter=&encoding-type=url"
+18-08-2025 at 13:16:23 | ERROR | client_API.py:167 - Error processing engine Двигатель 5: list index out of range
+18-08-2025 at 13:20:11 | ERROR | models_broker.py:159 - Prediction error for 2025-07-02_16-09-27_pipeline_saved: X has 28 features, but LogisticRegression is expecting 56 features as input.
+Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.11/threading.py", line 1002, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x7fe3814d4860>
+    └ <WorkerThread(AnyIO worker thread, started 140608622556864)>
+  File "/usr/local/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+    │    └ <function WorkerThread.run at 0x7fe21732eca0>
+    └ <WorkerThread(AnyIO worker thread, started 140608622556864)>
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 943, in run
+    result = context.run(func, *args)
+             │       │   │      └ ()
+             │       │   └ <function request_data at 0x7fe2173198a0>
+             │       └ <method 'run' of '_contextvars.Context' objects>
+             └ <_contextvars.Context object at 0x7fe37d956440>
+
+  File "/home/client/client_API.py", line 155, in request_data
+    result = app.model_broker.predict(engine.name, engine.model_name, result, app.server_url)
+             │   │            │       │      │     │      │           │       │   └ '192.168.1.106:8668'
+             │   │            │       │      │     │      │           │       └ <fastapi.applications.FastAPI object at 0x7fe217311e50>
+             │   │            │       │      │     │      │           └ [[0.002390780649974609, 0.00023335169957281105, 0.00028485955990464, 0.00031749693139135224, 0.00043249896711543447, 0.000496...
+             │   │            │       │      │     │      └ '2025-07-02_16-09-27_pipeline_saved'
+             │   │            │       │      │     └ <engine_class.EngineUnit object at 0x7fe21738ee50>
+             │   │            │       │      └ 'Двигатель 11111'
+             │   │            │       └ <engine_class.EngineUnit object at 0x7fe21738ee50>
+             │   │            └ <function ModelsBroker.predict at 0x7fe21a598ae0>
+             │   └ <models_broker.ModelsBroker object at 0x7fe217312550>
+             └ <fastapi.applications.FastAPI object at 0x7fe217311e50>
+
+  File "/home/client/models_broker.py", line 137, in predict
+    return self.make_prediction(model_name, data)
+           │    │               │           └ [[0.002390780649974609, 0.00023335169957281105, 0.00028485955990464, 0.00031749693139135224, 0.00043249896711543447, 0.000496...
+           │    │               └ '2025-07-02_16-09-27_pipeline_saved'
+           │    └ <function ModelsBroker.make_prediction at 0x7fe21a598c20>
+           └ <models_broker.ModelsBroker object at 0x7fe217312550>
+
+> File "/home/client/models_broker.py", line 154, in make_prediction
+    features = model["model"].predict((np.array([data]), np.array([0])))
+               │                       │  │      │       │  └ <built-in function array>
+               │                       │  │      │       └ <module 'numpy' from '/usr/local/lib/python3.11/site-packages/numpy/__init__.py'>
+               │                       │  │      └ [[0.002390780649974609, 0.00023335169957281105, 0.00028485955990464, 0.00031749693139135224, 0.00043249896711543447, 0.000496...
+               │                       │  └ <built-in function array>
+               │                       └ <module 'numpy' from '/usr/local/lib/python3.11/site-packages/numpy/__init__.py'>
+               └ {'classes': ['0', '1'], 'last_used': 1755523207.5223732, 'model': <fedot_ind.api.main.FedotIndustrial object at 0x7fe1ae904bd0>}
+
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/api/main.py", line 222, in predict
+    predict = self.solver.predict(self.predict_data, 'labels').predict
+              │    │      │       │    └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+              │    │      │       └ <fedot_ind.api.main.FedotIndustrial object at 0x7fe1ae904bd0>
+              │    │      └ <function Pipeline.predict at 0x7fe2e6ac3c40>
+              │    └ {'depth': 2, 'length': 2, 'nodes': [logit, quantile_extractor]}
+              └ <fedot_ind.api.main.FedotIndustrial object at 0x7fe1ae904bd0>
+  File "/usr/local/lib/python3.11/site-packages/fedot/core/pipelines/pipeline.py", line 285, in predict
+    result = self.root_node.predict(input_data=copied_input_data, output_mode=output_mode)
+             │    │                            │                              └ 'labels'
+             │    │                            └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+             │    └ <property object at 0x7fe2e6ad9120>
+             └ {'depth': 2, 'length': 2, 'nodes': [logit, quantile_extractor]}
+  File "/usr/local/lib/python3.11/site-packages/fedot/core/pipelines/node.py", line 231, in predict
+    operation_predict = self.operation.predict(fitted_operation=self.fitted_operation,
+                        │    │                                  │    └ <property object at 0x7fe2e6abd3a0>
+                        │    │                                  └ logit
+                        │    └ <property object at 0x7fe2e6abd350>
+                        └ logit
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/repository/industrial_implementations/abstract.py", line 223, in predict
+    return self._predict(fitted_operation, data, params, output_mode, is_fit_stage=False)
+           │    │        │                 │     │       └ 'labels'
+           │    │        │                 │     └ <fedot.core.operations.operation_parameters.OperationParameters object at 0x7fe1ecf8dad0>
+           │    │        │                 └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+           │    │        └ LogisticRegression()
+           │    └ <function predict_operation at 0x7fe21cf0ce00>
+           └ <fedot.core.operations.model.Model object at 0x7fe16c288190>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/repository/industrial_implementations/abstract.py", line 197, in predict_operation
+    prediction = self._eval_strategy.predict(
+                 │    │              └ <function IndustrialSkLearnEvaluationStrategy.predict at 0x7fe16c477920>
+                 │    └ <fedot_ind.core.operation.interfaces.industrial_model_strategy.IndustrialSkLearnClassificationStrategy object at 0x7fe37daa5ad0>
+                 └ <fedot.core.operations.model.Model object at 0x7fe16c288190>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/operation/interfaces/industrial_model_strategy.py", line 91, in predict
+    return self.multi_dim_dispatcher.predict(trained_operation, predict_data, output_mode=output_mode)
+           │    │                    │       │                  │                         └ 'labels'
+           │    │                    │       │                  └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+           │    │                    │       └ LogisticRegression()
+           │    │                    └ <function MultiDimPreprocessingStrategy.predict at 0x7fe16c4a7ec0>
+           │    └ <fedot_ind.core.operation.interfaces.industrial_preprocessing_strategy.MultiDimPreprocessingStrategy object at 0x7fe37deb87d0>
+           └ <fedot_ind.core.operation.interfaces.industrial_model_strategy.IndustrialSkLearnClassificationStrategy object at 0x7fe37daa5ad0>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/operation/interfaces/industrial_preprocessing_strategy.py", line 227, in predict
+    prediction = self._sklearn_compatible_prediction(trained_operation=trained_operation,
+                 │    │                                                └ LogisticRegression()
+                 │    └ <function MultiDimPreprocessingStrategy._sklearn_compatible_prediction at 0x7fe16c4a7a60>
+                 └ <fedot_ind.core.operation.interfaces.industrial_preprocessing_strategy.MultiDimPreprocessingStrategy object at 0x7fe37deb87d0>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/operation/interfaces/industrial_preprocessing_strategy.py", line 72, in _sklearn_compatible_prediction
+    prediction = self.operation_condition.output_mode_converter(
+                 │    │                   └ <function ConditionConverter.output_mode_converter at 0x7fe24df1bc40>
+                 │    └ <fedot_ind.core.architecture.preprocessing.data_convertor.ConditionConverter object at 0x7fe37c9f7910>
+                 └ <fedot_ind.core.operation.interfaces.industrial_preprocessing_strategy.MultiDimPreprocessingStrategy object at 0x7fe37deb87d0>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/architecture/preprocessing/data_convertor.py", line 409, in output_mode_converter
+    return self.operation_implementation.predict(self.train_data.features).reshape(-1, 1)
+           │    │                        │       │    │          └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+           │    │                        │       │    │                    9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+           │    │                        │       │    └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+           │    │                        │       └ <fedot_ind.core.architecture.preprocessing.data_convertor.ConditionConverter object at 0x7fe37c9f7910>
+           │    │                        └ <function LinearClassifierMixin.predict at 0x7fe2e78740e0>
+           │    └ LogisticRegression()
+           └ <fedot_ind.core.architecture.preprocessing.data_convertor.ConditionConverter object at 0x7fe37c9f7910>
+  File "/usr/local/lib/python3.11/site-packages/sklearn/linear_model/_base.py", line 382, in predict
+    scores = self.decision_function(X)
+             │    │                 └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+             │    │                           9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+             │    └ <function LinearClassifierMixin.decision_function at 0x7fe2e7874040>
+             └ LogisticRegression()
+  File "/usr/local/lib/python3.11/site-packages/sklearn/linear_model/_base.py", line 363, in decision_function
+    X = self._validate_data(X, accept_sparse="csr", reset=False)
+        │    │              └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+        │    │                        9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+        │    └ <function BaseEstimator._validate_data at 0x7fe2ec2bbec0>
+        └ LogisticRegression()
+  File "/usr/local/lib/python3.11/site-packages/sklearn/base.py", line 654, in _validate_data
+    self._check_n_features(X, reset=reset)
+    │    │                 │        └ False
+    │    │                 └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+    │    │                           9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+    │    └ <function BaseEstimator._check_n_features at 0x7fe2ec2bbd80>
+    └ LogisticRegression()
+  File "/usr/local/lib/python3.11/site-packages/sklearn/base.py", line 443, in _check_n_features
+    raise ValueError(
+
+ValueError: X has 28 features, but LogisticRegression is expecting 56 features as input.
+18-08-2025 at 13:20:11 | ERROR | client_API.py:163 - Value error processing engine Двигатель 11111: invalid literal for int() with base 10: 'Prediction error'
+18-08-2025 at 13:20:19 | ERROR | models_broker.py:159 - Prediction error for 2025-07-02_16-09-27_pipeline_saved: X has 28 features, but LogisticRegression is expecting 56 features as input.
+Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.11/threading.py", line 1002, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x7fe3814d4860>
+    └ <WorkerThread(AnyIO worker thread, started 140608622556864)>
+  File "/usr/local/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+    │    └ <function WorkerThread.run at 0x7fe21732eca0>
+    └ <WorkerThread(AnyIO worker thread, started 140608622556864)>
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 943, in run
+    result = context.run(func, *args)
+             │       │   │      └ ()
+             │       │   └ <function request_data at 0x7fe2173198a0>
+             │       └ <method 'run' of '_contextvars.Context' objects>
+             └ <_contextvars.Context object at 0x7fe37d520500>
+
+  File "/home/client/client_API.py", line 155, in request_data
+    result = app.model_broker.predict(engine.name, engine.model_name, result, app.server_url)
+             │   │            │       │      │     │      │           │       │   └ '192.168.1.106:8668'
+             │   │            │       │      │     │      │           │       └ <fastapi.applications.FastAPI object at 0x7fe217311e50>
+             │   │            │       │      │     │      │           └ [[0.002390780649974609, 0.00023335169957281105, 0.00028485955990464, 0.00031749693139135224, 0.00043249896711543447, 0.000496...
+             │   │            │       │      │     │      └ '2025-07-02_16-09-27_pipeline_saved'
+             │   │            │       │      │     └ <engine_class.EngineUnit object at 0x7fe21738ee50>
+             │   │            │       │      └ 'Двигатель 11111'
+             │   │            │       └ <engine_class.EngineUnit object at 0x7fe21738ee50>
+             │   │            └ <function ModelsBroker.predict at 0x7fe21a598ae0>
+             │   └ <models_broker.ModelsBroker object at 0x7fe217312550>
+             └ <fastapi.applications.FastAPI object at 0x7fe217311e50>
+
+  File "/home/client/models_broker.py", line 137, in predict
+    return self.make_prediction(model_name, data)
+           │    │               │           └ [[0.002390780649974609, 0.00023335169957281105, 0.00028485955990464, 0.00031749693139135224, 0.00043249896711543447, 0.000496...
+           │    │               └ '2025-07-02_16-09-27_pipeline_saved'
+           │    └ <function ModelsBroker.make_prediction at 0x7fe21a598c20>
+           └ <models_broker.ModelsBroker object at 0x7fe217312550>
+
+> File "/home/client/models_broker.py", line 154, in make_prediction
+    features = model["model"].predict((np.array([data]), np.array([0])))
+               │                       │  │      │       │  └ <built-in function array>
+               │                       │  │      │       └ <module 'numpy' from '/usr/local/lib/python3.11/site-packages/numpy/__init__.py'>
+               │                       │  │      └ [[0.002390780649974609, 0.00023335169957281105, 0.00028485955990464, 0.00031749693139135224, 0.00043249896711543447, 0.000496...
+               │                       │  └ <built-in function array>
+               │                       └ <module 'numpy' from '/usr/local/lib/python3.11/site-packages/numpy/__init__.py'>
+               └ {'classes': ['0', '1'], 'last_used': 1755523215.0909753, 'model': <fedot_ind.api.main.FedotIndustrial object at 0x7fe1ae904bd0>}
+
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/api/main.py", line 222, in predict
+    predict = self.solver.predict(self.predict_data, 'labels').predict
+              │    │      │       │    └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+              │    │      │       └ <fedot_ind.api.main.FedotIndustrial object at 0x7fe1ae904bd0>
+              │    │      └ <function Pipeline.predict at 0x7fe2e6ac3c40>
+              │    └ {'depth': 2, 'length': 2, 'nodes': [logit, quantile_extractor]}
+              └ <fedot_ind.api.main.FedotIndustrial object at 0x7fe1ae904bd0>
+  File "/usr/local/lib/python3.11/site-packages/fedot/core/pipelines/pipeline.py", line 285, in predict
+    result = self.root_node.predict(input_data=copied_input_data, output_mode=output_mode)
+             │    │                            │                              └ 'labels'
+             │    │                            └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+             │    └ <property object at 0x7fe2e6ad9120>
+             └ {'depth': 2, 'length': 2, 'nodes': [logit, quantile_extractor]}
+  File "/usr/local/lib/python3.11/site-packages/fedot/core/pipelines/node.py", line 231, in predict
+    operation_predict = self.operation.predict(fitted_operation=self.fitted_operation,
+                        │    │                                  │    └ <property object at 0x7fe2e6abd3a0>
+                        │    │                                  └ logit
+                        │    └ <property object at 0x7fe2e6abd350>
+                        └ logit
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/repository/industrial_implementations/abstract.py", line 223, in predict
+    return self._predict(fitted_operation, data, params, output_mode, is_fit_stage=False)
+           │    │        │                 │     │       └ 'labels'
+           │    │        │                 │     └ <fedot.core.operations.operation_parameters.OperationParameters object at 0x7fe1ecf8dad0>
+           │    │        │                 └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+           │    │        └ LogisticRegression()
+           │    └ <function predict_operation at 0x7fe21cf0ce00>
+           └ <fedot.core.operations.model.Model object at 0x7fe16c288190>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/repository/industrial_implementations/abstract.py", line 197, in predict_operation
+    prediction = self._eval_strategy.predict(
+                 │    │              └ <function IndustrialSkLearnEvaluationStrategy.predict at 0x7fe16c477920>
+                 │    └ <fedot_ind.core.operation.interfaces.industrial_model_strategy.IndustrialSkLearnClassificationStrategy object at 0x7fe37d882fd0>
+                 └ <fedot.core.operations.model.Model object at 0x7fe16c288190>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/operation/interfaces/industrial_model_strategy.py", line 91, in predict
+    return self.multi_dim_dispatcher.predict(trained_operation, predict_data, output_mode=output_mode)
+           │    │                    │       │                  │                         └ 'labels'
+           │    │                    │       │                  └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+           │    │                    │       └ LogisticRegression()
+           │    │                    └ <function MultiDimPreprocessingStrategy.predict at 0x7fe16c4a7ec0>
+           │    └ <fedot_ind.core.operation.interfaces.industrial_preprocessing_strategy.MultiDimPreprocessingStrategy object at 0x7fe37deede50>
+           └ <fedot_ind.core.operation.interfaces.industrial_model_strategy.IndustrialSkLearnClassificationStrategy object at 0x7fe37d882fd0>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/operation/interfaces/industrial_preprocessing_strategy.py", line 227, in predict
+    prediction = self._sklearn_compatible_prediction(trained_operation=trained_operation,
+                 │    │                                                └ LogisticRegression()
+                 │    └ <function MultiDimPreprocessingStrategy._sklearn_compatible_prediction at 0x7fe16c4a7a60>
+                 └ <fedot_ind.core.operation.interfaces.industrial_preprocessing_strategy.MultiDimPreprocessingStrategy object at 0x7fe37deede50>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/operation/interfaces/industrial_preprocessing_strategy.py", line 72, in _sklearn_compatible_prediction
+    prediction = self.operation_condition.output_mode_converter(
+                 │    │                   └ <function ConditionConverter.output_mode_converter at 0x7fe24df1bc40>
+                 │    └ <fedot_ind.core.architecture.preprocessing.data_convertor.ConditionConverter object at 0x7fe16ee14250>
+                 └ <fedot_ind.core.operation.interfaces.industrial_preprocessing_strategy.MultiDimPreprocessingStrategy object at 0x7fe37deede50>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/architecture/preprocessing/data_convertor.py", line 409, in output_mode_converter
+    return self.operation_implementation.predict(self.train_data.features).reshape(-1, 1)
+           │    │                        │       │    │          └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+           │    │                        │       │    │                    9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+           │    │                        │       │    └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+           │    │                        │       └ <fedot_ind.core.architecture.preprocessing.data_convertor.ConditionConverter object at 0x7fe16ee14250>
+           │    │                        └ <function LinearClassifierMixin.predict at 0x7fe2e78740e0>
+           │    └ LogisticRegression()
+           └ <fedot_ind.core.architecture.preprocessing.data_convertor.ConditionConverter object at 0x7fe16ee14250>
+  File "/usr/local/lib/python3.11/site-packages/sklearn/linear_model/_base.py", line 382, in predict
+    scores = self.decision_function(X)
+             │    │                 └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+             │    │                           9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+             │    └ <function LinearClassifierMixin.decision_function at 0x7fe2e7874040>
+             └ LogisticRegression()
+  File "/usr/local/lib/python3.11/site-packages/sklearn/linear_model/_base.py", line 363, in decision_function
+    X = self._validate_data(X, accept_sparse="csr", reset=False)
+        │    │              └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+        │    │                        9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+        │    └ <function BaseEstimator._validate_data at 0x7fe2ec2bbec0>
+        └ LogisticRegression()
+  File "/usr/local/lib/python3.11/site-packages/sklearn/base.py", line 654, in _validate_data
+    self._check_n_features(X, reset=reset)
+    │    │                 │        └ False
+    │    │                 └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+    │    │                           9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+    │    └ <function BaseEstimator._check_n_features at 0x7fe2ec2bbd80>
+    └ LogisticRegression()
+  File "/usr/local/lib/python3.11/site-packages/sklearn/base.py", line 443, in _check_n_features
+    raise ValueError(
+
+ValueError: X has 28 features, but LogisticRegression is expecting 56 features as input.
+18-08-2025 at 13:20:19 | ERROR | client_API.py:163 - Value error processing engine Двигатель 11111: invalid literal for int() with base 10: 'Prediction error'
+18-08-2025 at 13:20:26 | ERROR | models_broker.py:159 - Prediction error for 2025-07-02_16-09-27_pipeline_saved: X has 28 features, but LogisticRegression is expecting 56 features as input.
+Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.11/threading.py", line 1002, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x7fe3814d4860>
+    └ <WorkerThread(AnyIO worker thread, started 140608622556864)>
+  File "/usr/local/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+    │    └ <function WorkerThread.run at 0x7fe21732eca0>
+    └ <WorkerThread(AnyIO worker thread, started 140608622556864)>
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 943, in run
+    result = context.run(func, *args)
+             │       │   │      └ ()
+             │       │   └ <function request_data at 0x7fe2173198a0>
+             │       └ <method 'run' of '_contextvars.Context' objects>
+             └ <_contextvars.Context object at 0x7fe37a11b300>
+
+  File "/home/client/client_API.py", line 155, in request_data
+    result = app.model_broker.predict(engine.name, engine.model_name, result, app.server_url)
+             │   │            │       │      │     │      │           │       │   └ '192.168.1.106:8668'
+             │   │            │       │      │     │      │           │       └ <fastapi.applications.FastAPI object at 0x7fe217311e50>
+             │   │            │       │      │     │      │           └ [[0.002390780649974609, 0.00023335169957281105, 0.00028485955990464, 0.00031749693139135224, 0.00043249896711543447, 0.000496...
+             │   │            │       │      │     │      └ '2025-07-02_16-09-27_pipeline_saved'
+             │   │            │       │      │     └ <engine_class.EngineUnit object at 0x7fe21738ee50>
+             │   │            │       │      └ 'Двигатель 11111'
+             │   │            │       └ <engine_class.EngineUnit object at 0x7fe21738ee50>
+             │   │            └ <function ModelsBroker.predict at 0x7fe21a598ae0>
+             │   └ <models_broker.ModelsBroker object at 0x7fe217312550>
+             └ <fastapi.applications.FastAPI object at 0x7fe217311e50>
+
+  File "/home/client/models_broker.py", line 137, in predict
+    return self.make_prediction(model_name, data)
+           │    │               │           └ [[0.002390780649974609, 0.00023335169957281105, 0.00028485955990464, 0.00031749693139135224, 0.00043249896711543447, 0.000496...
+           │    │               └ '2025-07-02_16-09-27_pipeline_saved'
+           │    └ <function ModelsBroker.make_prediction at 0x7fe21a598c20>
+           └ <models_broker.ModelsBroker object at 0x7fe217312550>
+
+> File "/home/client/models_broker.py", line 154, in make_prediction
+    features = model["model"].predict((np.array([data]), np.array([0])))
+               │                       │  │      │       │  └ <built-in function array>
+               │                       │  │      │       └ <module 'numpy' from '/usr/local/lib/python3.11/site-packages/numpy/__init__.py'>
+               │                       │  │      └ [[0.002390780649974609, 0.00023335169957281105, 0.00028485955990464, 0.00031749693139135224, 0.00043249896711543447, 0.000496...
+               │                       │  └ <built-in function array>
+               │                       └ <module 'numpy' from '/usr/local/lib/python3.11/site-packages/numpy/__init__.py'>
+               └ {'classes': ['0', '1'], 'last_used': 1755523222.6428766, 'model': <fedot_ind.api.main.FedotIndustrial object at 0x7fe1ae904bd0>}
+
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/api/main.py", line 222, in predict
+    predict = self.solver.predict(self.predict_data, 'labels').predict
+              │    │      │       │    └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+              │    │      │       └ <fedot_ind.api.main.FedotIndustrial object at 0x7fe1ae904bd0>
+              │    │      └ <function Pipeline.predict at 0x7fe2e6ac3c40>
+              │    └ {'depth': 2, 'length': 2, 'nodes': [logit, quantile_extractor]}
+              └ <fedot_ind.api.main.FedotIndustrial object at 0x7fe1ae904bd0>
+  File "/usr/local/lib/python3.11/site-packages/fedot/core/pipelines/pipeline.py", line 285, in predict
+    result = self.root_node.predict(input_data=copied_input_data, output_mode=output_mode)
+             │    │                            │                              └ 'labels'
+             │    │                            └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+             │    └ <property object at 0x7fe2e6ad9120>
+             └ {'depth': 2, 'length': 2, 'nodes': [logit, quantile_extractor]}
+  File "/usr/local/lib/python3.11/site-packages/fedot/core/pipelines/node.py", line 231, in predict
+    operation_predict = self.operation.predict(fitted_operation=self.fitted_operation,
+                        │    │                                  │    └ <property object at 0x7fe2e6abd3a0>
+                        │    │                                  └ logit
+                        │    └ <property object at 0x7fe2e6abd350>
+                        └ logit
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/repository/industrial_implementations/abstract.py", line 223, in predict
+    return self._predict(fitted_operation, data, params, output_mode, is_fit_stage=False)
+           │    │        │                 │     │       └ 'labels'
+           │    │        │                 │     └ <fedot.core.operations.operation_parameters.OperationParameters object at 0x7fe1ecf8dad0>
+           │    │        │                 └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+           │    │        └ LogisticRegression()
+           │    └ <function predict_operation at 0x7fe21cf0ce00>
+           └ <fedot.core.operations.model.Model object at 0x7fe16c288190>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/repository/industrial_implementations/abstract.py", line 197, in predict_operation
+    prediction = self._eval_strategy.predict(
+                 │    │              └ <function IndustrialSkLearnEvaluationStrategy.predict at 0x7fe16c477920>
+                 │    └ <fedot_ind.core.operation.interfaces.industrial_model_strategy.IndustrialSkLearnClassificationStrategy object at 0x7fe37d532210>
+                 └ <fedot.core.operations.model.Model object at 0x7fe16c288190>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/operation/interfaces/industrial_model_strategy.py", line 91, in predict
+    return self.multi_dim_dispatcher.predict(trained_operation, predict_data, output_mode=output_mode)
+           │    │                    │       │                  │                         └ 'labels'
+           │    │                    │       │                  └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+           │    │                    │       └ LogisticRegression()
+           │    │                    └ <function MultiDimPreprocessingStrategy.predict at 0x7fe16c4a7ec0>
+           │    └ <fedot_ind.core.operation.interfaces.industrial_preprocessing_strategy.MultiDimPreprocessingStrategy object at 0x7fe37cbcb050>
+           └ <fedot_ind.core.operation.interfaces.industrial_model_strategy.IndustrialSkLearnClassificationStrategy object at 0x7fe37d532210>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/operation/interfaces/industrial_preprocessing_strategy.py", line 227, in predict
+    prediction = self._sklearn_compatible_prediction(trained_operation=trained_operation,
+                 │    │                                                └ LogisticRegression()
+                 │    └ <function MultiDimPreprocessingStrategy._sklearn_compatible_prediction at 0x7fe16c4a7a60>
+                 └ <fedot_ind.core.operation.interfaces.industrial_preprocessing_strategy.MultiDimPreprocessingStrategy object at 0x7fe37cbcb050>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/operation/interfaces/industrial_preprocessing_strategy.py", line 72, in _sklearn_compatible_prediction
+    prediction = self.operation_condition.output_mode_converter(
+                 │    │                   └ <function ConditionConverter.output_mode_converter at 0x7fe24df1bc40>
+                 │    └ <fedot_ind.core.architecture.preprocessing.data_convertor.ConditionConverter object at 0x7fe37ddce050>
+                 └ <fedot_ind.core.operation.interfaces.industrial_preprocessing_strategy.MultiDimPreprocessingStrategy object at 0x7fe37cbcb050>
+  File "/usr/local/lib/python3.11/site-packages/fedot_ind/core/architecture/preprocessing/data_convertor.py", line 409, in output_mode_converter
+    return self.operation_implementation.predict(self.train_data.features).reshape(-1, 1)
+           │    │                        │       │    │          └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+           │    │                        │       │    │                    9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+           │    │                        │       │    └ InputData(idx=array([0]), task=Task(task_type=<TaskTypesEnum.classification: 'classification'>, task_params=None), data_type=...
+           │    │                        │       └ <fedot_ind.core.architecture.preprocessing.data_convertor.ConditionConverter object at 0x7fe37ddce050>
+           │    │                        └ <function LinearClassifierMixin.predict at 0x7fe2e78740e0>
+           │    └ LogisticRegression()
+           └ <fedot_ind.core.architecture.preprocessing.data_convertor.ConditionConverter object at 0x7fe37ddce050>
+  File "/usr/local/lib/python3.11/site-packages/sklearn/linear_model/_base.py", line 382, in predict
+    scores = self.decision_function(X)
+             │    │                 └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+             │    │                           9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+             │    └ <function LinearClassifierMixin.decision_function at 0x7fe2e7874040>
+             └ LogisticRegression()
+  File "/usr/local/lib/python3.11/site-packages/sklearn/linear_model/_base.py", line 363, in decision_function
+    X = self._validate_data(X, accept_sparse="csr", reset=False)
+        │    │              └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+        │    │                        9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+        │    └ <function BaseEstimator._validate_data at 0x7fe2ec2bbec0>
+        └ LogisticRegression()
+  File "/usr/local/lib/python3.11/site-packages/sklearn/base.py", line 654, in _validate_data
+    self._check_n_features(X, reset=reset)
+    │    │                 │        └ False
+    │    │                 └ array([[8.97706494e+00, 1.13638253e+02, 3.07000000e+02, 2.24600716e-06,
+    │    │                           9.73775215e-01, 1.19899172e-03, 8.36366582e-0...
+    │    └ <function BaseEstimator._check_n_features at 0x7fe2ec2bbd80>
+    └ LogisticRegression()
+  File "/usr/local/lib/python3.11/site-packages/sklearn/base.py", line 443, in _check_n_features
+    raise ValueError(
+
+ValueError: X has 28 features, but LogisticRegression is expecting 56 features as input.
+18-08-2025 at 13:20:26 | ERROR | client_API.py:163 - Value error processing engine Двигатель 11111: invalid literal for int() with base 10: 'Prediction error'
+17-09-2025 at 13:14:34 | ERROR | EngineUnitList.py:37 - Load engines failed
+17-09-2025 at 13:41:32 | ERROR | EngineUnitList.py:37 - Load engines failed
+17-09-2025 at 13:49:06 | ERROR | EngineUnitList.py:37 - Load engines failed
+17-09-2025 at 14:22:56 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 14:28:04 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 14:33:11 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 14:38:18 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 14:43:23 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 14:48:32 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 14:53:36 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 14:58:49 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 15:03:57 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 15:09:10 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 15:14:17 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 15:19:23 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 15:24:31 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 15:29:37 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 15:34:42 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 15:39:53 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 15:44:59 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 15:50:06 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 15:55:09 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 16:00:17 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 16:05:25 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 16:10:38 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 16:15:44 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 16:20:56 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 16:26:08 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 16:31:19 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 16:36:31 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 16:41:40 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 16:46:45 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 16:51:52 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 16:56:57 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 17:02:05 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 17:07:12 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 17:12:22 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 17:17:36 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 17:22:43 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 17:27:46 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 17:32:55 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 17:38:04 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 17:43:08 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 17:48:18 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 17:53:26 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 17:58:38 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 18:03:48 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 18:09:00 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 18:14:05 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 18:19:10 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 18:24:17 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 18:29:23 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 18:34:29 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 18:39:37 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 18:44:48 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 18:49:59 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 18:55:06 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 19:00:16 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 19:05:24 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 19:10:33 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 19:15:41 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 19:20:53 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 19:26:02 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 19:31:07 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 19:36:17 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 19:41:27 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 19:46:38 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 19:51:47 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 19:56:54 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 20:02:01 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 20:07:10 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 20:12:18 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 20:17:23 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 20:22:29 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 20:27:40 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 20:32:52 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 20:38:00 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 20:43:06 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 20:48:15 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 20:53:25 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 20:58:31 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 21:03:41 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 21:08:47 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 21:13:58 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 21:19:02 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 21:24:12 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 21:29:18 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 21:34:24 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 21:39:32 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 21:44:38 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 21:49:47 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 21:54:55 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 22:00:09 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 22:05:19 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 22:10:28 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 22:15:35 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 22:20:45 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 22:25:56 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 22:31:04 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 22:36:09 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 22:41:18 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 22:46:30 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 22:51:39 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range
+17-09-2025 at 22:56:50 | ERROR | client_API.py:169 - Error processing engine Подшипник 1asda: list index out of range
+17-09-2025 at 23:02:00 | ERROR | client_API.py:169 - Error processing engine Двигатель 11111: list index out of range
+17-09-2025 at 23:07:07 | ERROR | client_API.py:169 - Error processing engine Двигатель 5: list index out of range

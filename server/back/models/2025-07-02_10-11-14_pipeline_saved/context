@@ -1,0 +1,22 @@
+{
+      "model_name": "2025-07-02_10-11-14_pipeline_saved",
+      "model_good_name": "test_model_new_format",
+      "data_shape": [
+            2,
+            1000
+      ],
+      "model_classes": [
+            "0",
+            "1"
+      ],
+      "description": "1000 lines",
+      "use_spectr": false,
+      "lines": "1000",
+      "seconds": "10",
+      "model_save_folder": "",
+      "s3_bucket": "",
+      "s3_access_key": "",
+      "s3_secret_key": "",
+      "s3_endpoint_url": "",
+      "s3_region": ""
+}

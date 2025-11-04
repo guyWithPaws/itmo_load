@@ -1,0 +1,160 @@
+#Main {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    color: white;
+}
+
+.linechart-container {
+    margin-top: 1rem;
+}
+
+.main-info {
+    color: rgb(255,160,122);
+    font-size: 1.2rem;
+    margin-top: .1rem;
+}
+
+.model-name {
+    color: white;
+}
+
+.table-header > tr {
+    border-bottom: 3px solid rgb(255,160,122);
+}
+
+.table-header > div {
+    display: flex;
+    justify-content: center;
+}
+
+.table-header th {
+    border-bottom: 3px solid rgb(255,160,122);
+}
+
+.table-header {
+    display: flex;
+    border-bottom: 3px solid rgb(255,160,122);
+    padding-bottom: 1rem;
+    align-items: center;
+    text-align: center;
+}
+
+
+.client-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border-bottom: 1px solid #ccc;
+}
+
+.info-block {
+    text-align: center;
+    align-self: center;
+    overflow-wrap: break-word
+}
+
+.manage-button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+.change-container {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+}
+
+.input-params {
+    padding: 5px;
+    font-size: 1rem;
+    border: 1px solid rgb(255,160,122);
+    border-radius: 10px;
+    margin-bottom: .3rem ;
+}
+
+
+
+.information-block {
+    display: flex;
+    margin: 0 auto;
+    gap: 2rem;
+}
+
+.client-info-container {
+    display: flex;
+    width: 100%;
+}
+
+.change-info-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    margin-top: 5rem;
+    margin-right: 2rem;
+    font-size: 1.2rem;
+}
+.change-info-container-custom {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    gap: 1rem;
+    font-size: 1.2rem;
+}
+.client-info-info {
+    margin-left: 1rem;
+}
+.charts-container {
+    width: 70%;
+}
+
+.general-label {
+    border-bottom: 2px solid rgb(255,160,122);
+}
+
+.input {
+    color: white;
+    border: none;
+    border-bottom: 3px solid #ddd;
+    padding: 10px 0;
+    margin-bottom: .5rem;
+    font-size: 1.1rem;
+    outline: none;
+    transition: border-color 0.3s ease, transform 0.2s ease;
+    background-color: transparent;
+    width: 100%;
+}
+
+.input:focus {
+    border-color: rgb(255, 160, 122);
+    transform: translateY(-2px);
+}
+
+
+.adaptive_placeholder::placeholder {
+    color: #999;
+}
+
+.redact-models-page {
+    width: 90%;
+    padding-left: 1rem;
+}
+
+.client-container {
+    border: 1px solid rgb(255, 160, 122);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+
+}

@@ -1,0 +1,22 @@
+{
+      "model_name": "2025-08-05_09-42-26_pipeline_saved",
+      "model_good_name": "Education_without_mqtt",
+      "data_shape": [
+            1,
+            1000
+      ],
+      "model_classes": [
+            "Normal",
+            "Vibration anomaly"
+      ],
+      "description": "without mqtt",
+      "use_spectr": false,
+      "lines": "1000",
+      "seconds": "1",
+      "model_save_folder": "",
+      "s3_bucket": "",
+      "s3_access_key": "",
+      "s3_secret_key": "",
+      "s3_endpoint_url": "",
+      "s3_region": ""
+}

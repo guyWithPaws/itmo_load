@@ -1,0 +1,668 @@
+[
+    {
+        "id": 59,
+        "type": "LOCATION",
+        "path": "59",
+        "telemetryNodes": [],
+        "name": "\u041e\u043c\u0441\u043a",
+        "description": "",
+        "mnemo": {},
+        "modeWork": {
+            "data": []
+        },
+        "diagnostics": {},
+        "attributes": {},
+        "unitData": {
+            "locationType": "system"
+        },
+        "created": "2025-03-09 14:09:32.547851000",
+        "branches": [
+            {
+                "id": 60,
+                "type": "LOCATION",
+                "path": "59.60",
+                "telemetryNodes": [],
+                "name": "\u0414\u0435\u043c\u043e \u0437\u0430\u043b",
+                "description": "",
+                "mnemo": {},
+                "modeWork": {
+                    "data": []
+                },
+                "diagnostics": {},
+                "attributes": {},
+                "unitData": {
+                    "locationType": "department"
+                },
+                "created": "2025-03-09 14:10:02.219781000",
+                "branches": [
+                    {
+                        "id": 61,
+                        "type": "UNIT",
+                        "path": "59.60.61",
+                        "telemetryNodes": [],
+                        "name": "\u0414\u0435\u043c\u043e \u0441\u0442\u0435\u043d\u0434",
+                        "mnemo": {
+                            "svgs": [],
+                            "width": "",
+                            "height": "",
+                            "images": [
+                                {
+                                    "id": 1741530247009,
+                                    "src": "1741530246892_photo_2025-03-09_17-23-55.jpg",
+                                    "size": {
+                                        "width": 704,
+                                        "height": 275
+                                    },
+                                    "position": {
+                                        "x": -29.53607177734375,
+                                        "y": -38.692535400390625
+                                    }
+                                }
+                            ],
+                            "widgets": [],
+                            "mnemoshemePhotos": {
+                                "svgs": [],
+                                "width": "",
+                                "height": "",
+                                "images": [],
+                                "widgets": []
+                            }
+                        },
+                        "modeWork": {
+                            "data": []
+                        },
+                        "diagnostics": {},
+                        "attributes": {},
+                        "unitData": {
+                            "id": "60",
+                            "name": "\u0414\u0435\u043c\u043e \u0441\u0442\u0435\u043d\u0434",
+                            "rate": "",
+                            "power": "",
+                            "created": "",
+                            "typeBasis": "tough",
+                            "placementBreadth": "",
+                            "placementLongitude": ""
+                        },
+                        "created": "2025-03-09 14:10:48.327575000",
+                        "branches": [
+                            {
+                                "id": 62,
+                                "type": "EQUIPMENT",
+                                "path": "59.60.61.62",
+                                "telemetryNodes": [
+                                    {
+                                        "id": 19,
+                                        "name": "\u0422\u043e\u043a \u0444\u0430\u0437\u0430 3",
+                                        "topic": "telemetry.59.60.61.62.mp19",
+                                        "telemetryTypeId": 4,
+                                        "dataHubId": 2,
+                                        "treeId": 62,
+                                        "created": "2025-03-10 00:43:38.858580000"
+                                    },
+                                    {
+                                        "id": 16,
+                                        "name": "\u041f\u043e\u0434\u0448\u0438\u043f\u043d\u0438\u043a B \u043e\u0441\u044c Y",
+                                        "topic": "telemetry.59.60.61.62.mp16",
+                                        "telemetryTypeId": 1,
+                                        "dataHubId": 2,
+                                        "treeId": 62,
+                                        "created": "2025-03-10 00:42:33.311795000"
+                                    },
+                                    {
+                                        "id": 15,
+                                        "name": "\u041f\u043e\u0434\u0448\u0438\u043f\u043d\u0438\u043a B \u043e\u0441\u044c X",
+                                        "topic": "telemetry.59.60.61.62.mp15",
+                                        "telemetryTypeId": 1,
+                                        "dataHubId": 2,
+                                        "treeId": 62,
+                                        "created": "2025-03-10 00:42:17.625422000"
+                                    },
+                                    {
+                                        "id": 14,
+                                        "name": "\u041f\u043e\u0434\u0448\u0438\u043f\u043d\u0438\u043a A \u043e\u0441\u044c Y",
+                                        "topic": "telemetry.59.60.61.62.mp14",
+                                        "telemetryTypeId": 1,
+                                        "dataHubId": 2,
+                                        "treeId": 62,
+                                        "created": "2025-03-09 15:55:23.828232000"
+                                    },
+                                    {
+                                        "id": 13,
+                                        "name": "\u041f\u043e\u0434\u0448\u0438\u043f\u043d\u0438\u043a A \u043e\u0441\u044c X",
+                                        "topic": "telemetry.59.60.61.62.mp13",
+                                        "telemetryTypeId": 1,
+                                        "dataHubId": 2,
+                                        "treeId": 62,
+                                        "created": "2025-03-09 15:54:58.100950000"
+                                    },
+                                    {
+                                        "id": 17,
+                                        "name": "\u0422\u043e\u043a \u0444\u0430\u0437\u0430 1",
+                                        "topic": "telemetry.59.60.61.62.mp17",
+                                        "telemetryTypeId": 4,
+                                        "dataHubId": 2,
+                                        "treeId": 62,
+                                        "created": "2025-03-10 00:43:03.052765000"
+                                    },
+                                    {
+                                        "id": 21,
+                                        "name": "\u0422\u0430\u0445\u043e\u043c\u0435\u0442\u0440 \u0432\u0445. \u0432\u0430\u043b",
+                                        "topic": "telemetry.59.60.61.62.mp21",
+                                        "telemetryTypeId": 2,
+                                        "dataHubId": 2,
+                                        "treeId": 62,
+                                        "created": "2025-03-21 08:09:48.663747000"
+                                    },
+                                    {
+                                        "id": 18,
+                                        "name": "\u0422\u043e\u043a \u0444\u0430\u0437\u0430 2",
+                                        "topic": "telemetry.59.60.61.62.mp18",
+                                        "telemetryTypeId": 4,
+                                        "dataHubId": 2,
+                                        "treeId": 62,
+                                        "created": "2025-03-10 00:43:15.269614000"
+                                    },
+                                    {
+                                        "id": 22,
+                                        "name": "\u0422\u0430\u0445\u043e\u043c\u0435\u0442\u0440 \u0432\u044b\u0445. \u0432\u0430\u043b",
+                                        "topic": "telemetry.59.60.61.62.mp22",
+                                        "telemetryTypeId": 2,
+                                        "dataHubId": 2,
+                                        "treeId": 62,
+                                        "created": "2025-03-21 08:10:07.211563000"
+                                    }
+                                ],
+                                "name": "\u042d\u0414 1",
+                                "mnemo": {
+                                    "svgs": [],
+                                    "width": "100%",
+                                    "height": "100%",
+                                    "images": [],
+                                    "widgets": [],
+                                    "mnemoshemePhotos": {
+                                        "svgs": [],
+                                        "width": "100%",
+                                        "height": "100%",
+                                        "images": [],
+                                        "widgets": []
+                                    }
+                                },
+                                "modeWork": {
+                                    "data": [
+                                        {
+                                            "id": "0.7909519385666908",
+                                            "name": "\u0412\u044b\u043a\u043b\u044e\u0447\u0435\u043d",
+                                            "conditionModeWork": [
+                                                {
+                                                    "id": "0.7439190046591491",
+                                                    "value": "1",
+                                                    "condition": "<",
+                                                    "parameter": "rms",
+                                                    "measurmentPoint": 17
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "0.6942898660033479",
+                                            "name": "\u0425\u043e\u043b\u043e\u0441\u0442\u043e\u0439 \u0445\u043e\u0434",
+                                            "conditionModeWork": [
+                                                {
+                                                    "id": "0.7838483445895335",
+                                                    "value": "1",
+                                                    "condition": ">=",
+                                                    "parameter": "rms",
+                                                    "measurmentPoint": 17
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "0.9230084083043788",
+                                            "name": "\u041f\u043e\u0434 \u043d\u0430\u0433\u0440\u0443\u0437\u043a\u043e\u0439",
+                                            "conditionModeWork": []
+                                        },
+                                        {
+                                            "id": "0.734556695024968",
+                                            "name": "\u0421\u0432\u0435\u0440\u0445 \u043d\u0430\u0433\u0440\u0443\u0437\u043a\u0430",
+                                            "conditionModeWork": []
+                                        },
+                                        {
+                                            "id": "0.1573576464424573",
+                                            "name": "1-\u0430\u044f \u043f\u0435\u0440\u0435\u0434\u0430\u0447\u0430",
+                                            "conditionModeWork": [
+                                                {
+                                                    "id": "0.9723890385411698",
+                                                    "value": "0",
+                                                    "condition": ">",
+                                                    "parameter": "rpm",
+                                                    "measurmentPoint": 21
+                                                },
+                                                {
+                                                    "id": "0.3800267912745696",
+                                                    "value": "1000",
+                                                    "condition": "<",
+                                                    "parameter": "rpm",
+                                                    "measurmentPoint": 21
+                                                },
+                                                {
+                                                    "id": "0.4510026454795575",
+                                                    "value": "100",
+                                                    "condition": ">",
+                                                    "parameter": "rpm",
+                                                    "measurmentPoint": 22
+                                                },
+                                                {
+                                                    "id": "0.7582391808900184",
+                                                    "value": "200",
+                                                    "condition": "<",
+                                                    "parameter": "rpm",
+                                                    "measurmentPoint": 22
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                },
+                                "diagnostics": {
+                                    "customFrequencies": [
+                                        {
+                                            "id": 1741767609620,
+                                            "alarm": "15",
+                                            "warning": "12",
+                                            "frequency": "40",
+                                            "measurementPointId": 13
+                                        },
+                                        {
+                                            "id": 1741767715154,
+                                            "alarm": "19",
+                                            "warning": "16",
+                                            "frequency": "80",
+                                            "measurementPointId": 13
+                                        }
+                                    ]
+                                },
+                                "attributes": {},
+                                "unitData": {
+                                    "id": 62,
+                                    "cos": "",
+                                    "name": "\u042d\u0414 1",
+                                    "path": "59.60.61.62",
+                                    "type": "EQUIPMENT",
+                                    "mnemo": {},
+                                    "power": "2,2",
+                                    "torque": "",
+                                    "created": "2025-03-09 14:11:03.304250000",
+                                    "sliding": "",
+                                    "voltage": "",
+                                    "bearings": [
+                                        {
+                                            "id": 17414,
+                                            "model": "6205",
+                                            "company": "FAFNIR",
+                                            "innerRing": "5.43",
+                                            "outerRing": "3.57",
+                                            "separator": "0.40",
+                                            "companyModel": "FAFNIR 6205",
+                                            "rollingElements": "4.64",
+                                            "installationLocation": "front"
+                                        },
+                                        {
+                                            "id": 17414,
+                                            "model": "6205",
+                                            "company": "FAFNIR",
+                                            "innerRing": "5.43",
+                                            "outerRing": "3.57",
+                                            "separator": "0.40",
+                                            "companyModel": "FAFNIR 6205",
+                                            "rollingElements": "4.64",
+                                            "installationLocation": "rear"
+                                        }
+                                    ],
+                                    "branches": [],
+                                    "attributes": {},
+                                    "countSteps": "",
+                                    "efficiency": "",
+                                    "nPolePairs": "4",
+                                    "numberAxes": "",
+                                    "countBlades": "",
+                                    "countShafts": "",
+                                    "networkFreq": "50",
+                                    "bearingsType": "rolling",
+                                    "nStatorSlots": "",
+                                    "ratedCurrent": "",
+                                    "rotationFreq": "",
+                                    "equipmentType": "motor",
+                                    "noLoadCurrent": "",
+                                    "operatingTime": "",
+                                    "maxLoadCurrent": "",
+                                    "numberBearings": "",
+                                    "telemetryNodes": [],
+                                    "numberGearboxes": "",
+                                    "BearingOnEachShaft": "",
+                                    "countWorkingElements": "",
+                                    "motorSlidingBearingInfo": ""
+                                },
+                                "created": "2025-03-09 14:11:03.304250000",
+                                "branches": []
+                            },
+                            {
+                                "id": 63,
+                                "type": "EQUIPMENT",
+                                "path": "59.60.61.63",
+                                "telemetryNodes": [
+                                    {
+                                        "id": 158,
+                                        "name": "\u041f\u0440\u0438\u0432\u043e\u0434\u043d\u0430\u044f \u0441\u0442\u043e\u0440\u043e\u043d\u0430 \u043e\u0441\u044c \u0425",
+                                        "topic": "telemetry.59.60.61.63.mp158",
+                                        "telemetryTypeId": 1,
+                                        "dataHubId": 2,
+                                        "treeId": 63,
+                                        "created": "2025-04-07 10:06:22.172560000"
+                                    },
+                                    {
+                                        "id": 159,
+                                        "name": "\u041f\u0440\u0438\u0432\u043e\u0434\u043d\u0430\u044f \u0441\u0442\u043e\u0440\u043e\u043d\u0430 \u043e\u0441\u044c Y",
+                                        "topic": "telemetry.59.60.61.63.mp159",
+                                        "telemetryTypeId": 1,
+                                        "dataHubId": 2,
+                                        "treeId": 63,
+                                        "created": "2025-04-07 10:06:40.395583000"
+                                    },
+                                    {
+                                        "id": 160,
+                                        "name": "\u041d\u0435 \u043f\u0440\u0438\u0432\u043e\u0434\u043d\u0430\u044f \u0441\u0442\u043e\u0440\u043e\u043d\u0430 \u043e\u0441\u044c \u0425",
+                                        "topic": "telemetry.59.60.61.63.mp160",
+                                        "telemetryTypeId": 1,
+                                        "dataHubId": 2,
+                                        "treeId": 63,
+                                        "created": "2025-04-07 10:06:56.898111000"
+                                    },
+                                    {
+                                        "id": 161,
+                                        "name": "\u041d\u0435 \u043f\u0440\u0438\u0432\u043e\u0434\u043d\u0430\u044f \u0441\u0442\u043e\u0440\u043e\u043d\u0430 \u043e\u0441\u044c Y",
+                                        "topic": "telemetry.59.60.61.63.mp161",
+                                        "telemetryTypeId": 1,
+                                        "dataHubId": 2,
+                                        "treeId": 63,
+                                        "created": "2025-04-07 10:07:11.651802000"
+                                    },
+                                    {
+                                        "id": 163,
+                                        "name": "\u041d\u0438\u043a\u0438\u0442\u0430",
+                                        "topic": "telemetry.59.60.61.63.mp163",
+                                        "telemetryTypeId": 1,
+                                        "dataHubId": 1,
+                                        "treeId": 63,
+                                        "created": "2025-04-09 07:27:58.382010000"
+                                    }
+                                ],
+                                "name": "\u041c\u0443\u043b\u044c\u0442\u0438\u043f\u043b\u0438\u043a\u0430\u0442\u043e\u0440",
+                                "mnemo": {},
+                                "modeWork": {
+                                    "data": []
+                                },
+                                "diagnostics": {},
+                                "attributes": {},
+                                "unitData": {
+                                    "id": 63,
+                                    "name": "\u041c\u0443\u043b\u044c\u0442\u0438\u043f\u043b\u0438\u043a\u0430\u0442\u043e\u0440",
+                                    "note": "",
+                                    "path": "59.60.61.63",
+                                    "type": "EQUIPMENT",
+                                    "mnemo": {},
+                                    "model": "",
+                                    "torque": "",
+                                    "created": "2025-03-09 14:27:04.899784000",
+                                    "branches": [],
+                                    "gearRatio": "",
+                                    "gearboxes": [
+                                        {
+                                            "bearings": [
+                                                {
+                                                    "id": 17414,
+                                                    "model": "6205",
+                                                    "company": "FAFNIR",
+                                                    "innerRing": "5.43",
+                                                    "outerRing": "3.57",
+                                                    "separator": "0.40",
+                                                    "companyModel": "FAFNIR 6205",
+                                                    "rollingElements": "4.64",
+                                                    "installationLocation": ""
+                                                },
+                                                {
+                                                    "id": 17414,
+                                                    "model": "6205",
+                                                    "company": "FAFNIR",
+                                                    "innerRing": "5.43",
+                                                    "outerRing": "3.57",
+                                                    "separator": "0.40",
+                                                    "companyModel": "FAFNIR 6205",
+                                                    "rollingElements": "4.64",
+                                                    "installationLocation": ""
+                                                }
+                                            ],
+                                            "shaftName": "1",
+                                            "gearWheels": []
+                                        }
+                                    ],
+                                    "attributes": {},
+                                    "countSteps": "",
+                                    "numberAxes": "",
+                                    "countBlades": "",
+                                    "countShafts": "",
+                                    "gearboxType": "",
+                                    "bearingsType": "rolling",
+                                    "equipmentType": "gearbox",
+                                    "operatingTime": "",
+                                    "numberBearings": "",
+                                    "rotationFreqIn": "29.5",
+                                    "telemetryNodes": [],
+                                    "numberGearboxes": "",
+                                    "rotationFreqOut": "50.17",
+                                    "BearingOnEachShaft": "",
+                                    "countWorkingElements": ""
+                                },
+                                "created": "2025-03-09 14:27:04.899784000",
+                                "branches": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "type": "LOCATION",
+        "path": "53",
+        "telemetryNodes": [],
+        "name": "\u0417\u0430\u0432\u043e\u0434 1 (\u0421\u0430\u043f\u0444\u0438\u0440)",
+        "description": "",
+        "mnemo": {},
+        "modeWork": {
+            "data": []
+        },
+        "diagnostics": {},
+        "attributes": {},
+        "unitData": {
+            "locationType": "system"
+        },
+        "created": "2025-03-06 09:41:36.799154000",
+        "branches": [
+            {
+                "id": 54,
+                "type": "UNIT",
+                "path": "53.54",
+                "telemetryNodes": [],
+                "name": "postman-\u0430\u0433\u0440\u0435\u0433\u0430\u0442",
+                "description": "",
+                "mnemo": {},
+                "modeWork": {
+                    "data": []
+                },
+                "diagnostics": {},
+                "attributes": {},
+                "unitData": {
+                    "id": "54",
+                    "name": "postman-\u0430\u0433\u0440\u0435\u0433\u0430\u0442",
+                    "rate": "11111",
+                    "power": "11111",
+                    "created": "2025-03-10 09:34:01.540643000",
+                    "typeBasis": "tough",
+                    "placementBreadth": "1111",
+                    "placementLongitude": "1111"
+                },
+                "created": "2025-03-10 09:34:01.540643000",
+                "branches": [
+                    {
+                        "id": 55,
+                        "type": "UNIT",
+                        "path": "53.54.55",
+                        "telemetryNodes": [],
+                        "name": "\u0414\u0435\u043c\u043e \u0441\u0442\u0435\u043d\u0434",
+                        "mnemo": {},
+                        "modeWork": {
+                            "data": []
+                        },
+                        "diagnostics": {},
+                        "attributes": {},
+                        "unitData": {
+                            "id": "54",
+                            "name": "\u0414\u0435\u043c\u043e \u0441\u0442\u0435\u043d\u0434",
+                            "rate": "",
+                            "power": "",
+                            "created": "",
+                            "typeBasis": "",
+                            "placementBreadth": "",
+                            "placementLongitude": ""
+                        },
+                        "created": "2025-03-06 09:42:05.172079000",
+                        "branches": [
+                            {
+                                "id": 56,
+                                "type": "EQUIPMENT",
+                                "path": "53.54.55.56",
+                                "telemetryNodes": [
+                                    {
+                                        "id": 11,
+                                        "name": "\u041f\u043e\u0434\u0448\u0438\u043f\u043d\u0438\u043a \u043e\u0441\u044c X",
+                                        "topic": "telemetry.53.54.55.56.mp11",
+                                        "telemetryTypeId": 4,
+                                        "dataHubId": 1,
+                                        "treeId": 56,
+                                        "created": "2025-03-06 09:42:53.060249000"
+                                    }
+                                ],
+                                "name": "\u042d\u0414 1",
+                                "mnemo": {
+                                    "svgs": [
+                                        {
+                                            "id": 1741605757627,
+                                            "src": "1741605766064_Asset 4.svg",
+                                            "size": {
+                                                "width": 100,
+                                                "height": 100
+                                            },
+                                            "textSvg": "<svg id=\"Layer_2\" data-name=\"Layer 2\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 874.592 2463.293\" width=\"1200\" height=\"800\">\n  <g id=\"Layer_1-2\" data-name=\"Layer 1\">\n    <rect x=\"359.987\" y=\".5\" width=\"440.662\" height=\"1310.388\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    <line x1=\"580.318\" y1=\".5\" x2=\"580.318\" y2=\"1612.394\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <rect x=\".5\" y=\"1531.219\" width=\"873.592\" height=\"305.371\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    <rect x=\"73.944\" y=\"1612.394\" width=\"726.705\" height=\"143.022\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    <line x1=\"216.965\" y1=\"1755.415\" x2=\"216.965\" y2=\"2462.793\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <rect x=\"93.271\" y=\"2060.786\" width=\"251.254\" height=\"402.007\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    <line x1=\"267.216\" y1=\"1946.071\" x2=\"166.714\" y2=\"1946.071\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"267.216\" y1=\"1953.802\" x2=\"166.714\" y2=\"1953.802\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"634.434\" y1=\"1416.935\" x2=\"526.202\" y2=\"1416.935\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"634.135\" y1=\"1425.095\" x2=\"525.902\" y2=\"1425.095\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"363.853\" y1=\"1612.394\" x2=\"363.853\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"218.898\" y1=\"1533.152\" x2=\"218.898\" y2=\"1610.461\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <g>\n      <rect x=\"547.288\" y=\"1542.816\" width=\"65.461\" height=\"57.982\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"556.492\" y=\"1551.38\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"556.492\" y=\"1574.572\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"588.811\" y=\"1551.38\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"588.811\" y=\"1574.572\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    </g>\n    <g>\n      <rect x=\"184.235\" y=\"1767.012\" width=\"65.461\" height=\"57.982\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"193.439\" y=\"1775.576\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"193.439\" y=\"1798.769\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"225.758\" y=\"1775.576\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"225.758\" y=\"1798.769\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    </g>\n    <g>\n      <rect x=\"186.168\" y=\"1554.828\" width=\"65.461\" height=\"33.823\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"195.372\" y=\"1563.393\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"227.691\" y=\"1563.393\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    </g>\n    <g>\n      <rect x=\"547.587\" y=\"1779.158\" width=\"65.461\" height=\"33.823\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"556.792\" y=\"1787.722\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"589.111\" y=\"1787.722\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    </g>\n    <line x1=\"580.018\" y1=\"1755.415\" x2=\"580.018\" y2=\"1836.59\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <g>\n      <rect x=\"184.235\" y=\"2086.25\" width=\"65.461\" height=\"33.823\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"193.439\" y=\"2094.815\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"225.758\" y=\"2094.815\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    </g>\n    <g>\n      <rect x=\"184.235\" y=\"2403.445\" width=\"65.461\" height=\"33.823\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"193.439\" y=\"2412.009\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n      <rect x=\"225.758\" y=\"2412.009\" width=\"15.462\" height=\"16.561\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></rect>\n    </g>\n    <line x1=\"117.574\" y1=\"1612.394\" x2=\"73.944\" y2=\"1655.267\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"166.714\" y1=\"1612.394\" x2=\"73.944\" y2=\"1706.162\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"218.898\" y1=\"1610.461\" x2=\"73.944\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"272.191\" y1=\"1612.394\" x2=\"129.17\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"320.509\" y1=\"1612.394\" x2=\"176.199\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"363.853\" y1=\"1620.478\" x2=\"227.691\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"363.853\" y1=\"1669.44\" x2=\"277.345\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"363.853\" y1=\"1720.979\" x2=\"332.64\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"363.853\" y1=\"1698.431\" x2=\"420.367\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"363.853\" y1=\"1651.401\" x2=\"471.262\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"377.203\" y1=\"1612.394\" x2=\"522.157\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"430.675\" y1=\"1612.394\" x2=\"572.253\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"478.348\" y1=\"1612.394\" x2=\"623.303\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"531.176\" y1=\"1612.394\" x2=\"676.13\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"580.318\" y1=\"1612.394\" x2=\"724.448\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"634.434\" y1=\"1612.394\" x2=\"775.988\" y2=\"1755.415\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"685.15\" y1=\"1612.394\" x2=\"800.649\" y2=\"1726.923\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"735.4\" y1=\"1612.394\" x2=\"800.649\" y2=\"1679.103\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <line x1=\"787.584\" y1=\"1612.394\" x2=\"800.649\" y2=\"1626.92\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    <g>\n      <line x1=\"521.942\" y1=\"24.693\" x2=\"558.02\" y2=\"24.693\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"521.942\" y1=\"74.944\" x2=\"558.02\" y2=\"74.944\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"558.02\" y1=\"24.693\" x2=\"558.02\" y2=\"74.944\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"521.942\" y1=\"197.35\" x2=\"558.02\" y2=\"197.35\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"521.942\" y1=\"247.601\" x2=\"558.02\" y2=\"247.601\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"558.02\" y1=\"197.35\" x2=\"558.02\" y2=\"247.601\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"521.942\" y1=\"370.006\" x2=\"558.02\" y2=\"370.006\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"521.942\" y1=\"420.257\" x2=\"558.02\" y2=\"420.257\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"558.02\" y1=\"370.006\" x2=\"558.02\" y2=\"420.257\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"521.942\" y1=\"542.663\" x2=\"558.02\" y2=\"542.663\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"521.942\" y1=\"592.914\" x2=\"558.02\" y2=\"592.914\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"558.02\" y1=\"542.663\" x2=\"558.02\" y2=\"592.914\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"521.942\" y1=\"715.319\" x2=\"558.02\" y2=\"715.319\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"521.942\" y1=\"765.57\" x2=\"558.02\" y2=\"765.57\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"558.02\" y1=\"715.319\" x2=\"558.02\" y2=\"765.57\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"521.942\" y1=\"887.976\" x2=\"558.02\" y2=\"887.976\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"521.942\" y1=\"938.227\" x2=\"558.02\" y2=\"938.227\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"558.02\" y1=\"887.976\" x2=\"558.02\" y2=\"938.227\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"521.942\" y1=\"1060.632\" x2=\"558.02\" y2=\"1060.632\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"521.942\" y1=\"1110.883\" x2=\"558.02\" y2=\"1110.883\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"558.02\" y1=\"1060.632\" x2=\"558.02\" y2=\"1110.883\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"521.942\" y1=\"1233.289\" x2=\"558.02\" y2=\"1233.289\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"521.942\" y1=\"1283.54\" x2=\"558.02\" y2=\"1283.54\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"558.02\" y1=\"1233.289\" x2=\"558.02\" y2=\"1283.54\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"640.351\" y1=\"1283.54\" x2=\"604.273\" y2=\"1283.54\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"640.351\" y1=\"1233.289\" x2=\"604.273\" y2=\"1233.289\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"604.273\" y1=\"1283.54\" x2=\"604.273\" y2=\"1233.289\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"640.351\" y1=\"1110.883\" x2=\"604.273\" y2=\"1110.883\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"640.351\" y1=\"1060.632\" x2=\"604.273\" y2=\"1060.632\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"604.273\" y1=\"1110.883\" x2=\"604.273\" y2=\"1060.632\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"640.351\" y1=\"938.227\" x2=\"604.273\" y2=\"938.227\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"640.351\" y1=\"887.976\" x2=\"604.273\" y2=\"887.976\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"604.273\" y1=\"938.227\" x2=\"604.273\" y2=\"887.976\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"640.351\" y1=\"765.57\" x2=\"604.273\" y2=\"765.57\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"640.351\" y1=\"715.319\" x2=\"604.273\" y2=\"715.319\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"604.273\" y1=\"765.57\" x2=\"604.273\" y2=\"715.319\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"640.351\" y1=\"592.914\" x2=\"604.273\" y2=\"592.914\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"640.351\" y1=\"542.663\" x2=\"604.273\" y2=\"542.663\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"604.273\" y1=\"592.914\" x2=\"604.273\" y2=\"542.663\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"640.351\" y1=\"420.257\" x2=\"604.273\" y2=\"420.257\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"640.351\" y1=\"370.006\" x2=\"604.273\" y2=\"370.006\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"604.273\" y1=\"420.257\" x2=\"604.273\" y2=\"370.006\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"640.351\" y1=\"247.601\" x2=\"604.273\" y2=\"247.601\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"640.351\" y1=\"197.35\" x2=\"604.273\" y2=\"197.35\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"604.273\" y1=\"247.601\" x2=\"604.273\" y2=\"197.35\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n    <g>\n      <line x1=\"640.351\" y1=\"74.944\" x2=\"604.273\" y2=\"74.944\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"640.351\" y1=\"24.693\" x2=\"604.273\" y2=\"24.693\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n      <line x1=\"604.273\" y1=\"74.944\" x2=\"604.273\" y2=\"24.693\" fill=\"none\" stroke=\"#000\" stroke-miterlimit=\"10\"></line>\n    </g>\n  </g>\n</svg>",
+                                            "position": {
+                                                "x": -92,
+                                                "y": 50
+                                            }
+                                        }
+                                    ],
+                                    "width": "",
+                                    "height": "",
+                                    "images": [],
+                                    "widgets": [
+                                        {
+                                            "id": 1741605771634,
+                                            "text": "--",
+                                            "unit": "",
+                                            "point": {
+                                                "x": 562.2519179254795,
+                                                "y": 559.8488004165872
+                                            },
+                                            "topic": "",
+                                            "width": 200,
+                                            "border": "1px solid black",
+                                            "height": 100,
+                                            "maxSum": null,
+                                            "minSum": null,
+                                            "message": "Default Message",
+                                            "BoldText": "bold",
+                                            "isWidget": true,
+                                            "position": {
+                                                "x": 740.4186659723545,
+                                                "y": 375.3821561294779
+                                            },
+                                            "textColor": "#000000",
+                                            "isPointSvg": false,
+                                            "widgetText": "--",
+                                            "stickIdName": 0,
+                                            "widgetColor": "white",
+                                            "FontSizeText": "14px",
+                                            "isFotoWidget": false,
+                                            "pachNavigate": "",
+                                            "positionTextX": "center",
+                                            "positionTextY": "top",
+                                            "MeasuringPoint": "",
+                                            "isBorderWidget": false,
+                                            "pachIdNavigate": 0,
+                                            "pachNameNavigate": "",
+                                            "pachTypeNavigate": "",
+                                            "isFotoWidgetImgSrc": "",
+                                            "isFotoWidgetImgSrcId": null,
+                                            "isFotoWidgetImgSrcSize": null,
+                                            "isFotoWidgetImgSrcPosition": null
+                                        }
+                                    ],
+                                    "mnemoshemePhotos": {
+                                        "svgs": [],
+                                        "width": "",
+                                        "height": "",
+                                        "images": [],
+                                        "widgets": []
+                                    }
+                                },
+                                "modeWork": {
+                                    "data": []
+                                },
+                                "diagnostics": {},
+                                "attributes": {},
+                                "unitData": {
+                                    "cos": "",
+                                    "name": "\u042d\u0414 1",
+                                    "power": "",
+                                    "torque": "",
+                                    "sliding": "",
+                                    "voltage": "",
+                                    "bearings": [],
+                                    "countSteps": "",
+                                    "efficiency": "",
+                                    "nPolePairs": "",
+                                    "numberAxes": "",
+                                    "countBlades": "",
+                                    "countShafts": "",
+                                    "networkFreq": "",
+                                    "bearingsType": "",
+                                    "nStatorSlots": "",
+                                    "ratedCurrent": "",
+                                    "rotationFreq": "",
+                                    "equipmentType": "motor",
+                                    "noLoadCurrent": "",
+                                    "operatingTime": "",
+                                    "maxLoadCurrent": "",
+                                    "numberBearings": "",
+                                    "numberGearboxes": "",
+                                    "BearingOnEachShaft": "",
+                                    "countWorkingElements": "",
+                                    "motorSlidingBearingInfo": ""
+                                },
+                                "created": "2025-03-06 09:42:16.191544000",
+                                "branches": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

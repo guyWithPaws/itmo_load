@@ -1,0 +1,6 @@
+.idea
+venv
+venv10
+__pycache__
+composition_results
+.lock

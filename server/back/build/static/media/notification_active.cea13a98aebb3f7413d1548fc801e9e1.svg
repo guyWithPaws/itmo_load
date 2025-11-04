@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1080" height="1080" viewBox="0 0 1080 1080" xml:space="preserve">
+<g transform="matrix(1 0 0 1 540 540)" id="b1a4e9bd-4b29-4327-8c39-519333c5db0e"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1; visibility: hidden;" vector-effect="non-scaling-stroke"  x="-540" y="-540" rx="0" ry="0" width="1080" height="1080" />
+</g>
+<g transform="matrix(1 0 0 1 540 540)" id="5a81e70e-91a1-4dca-9fe8-9ee740dc32f1"  >
+</g>
+<g transform="matrix(1.21 0 0 1.21 540 540)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: #1a1a1a; fill-rule: nonzero; opacity: 1;"  transform=" translate(-512, -512)" d="M 816 768 L 792 768 L 792 428 C 792 286.9 687.7 170.3 552 150.89999999999998 L 552 112 C 552 89.9 534.1 72 512 72 C 489.9 72 472 89.9 472 112 L 472 150.9 C 336.3 170.3 232 286.9 232 428 L 232 768 L 208 768 C 190.3 768 176 782.3 176 800 L 176 832 C 176 836.4 179.6 840 184 840 L 400 840 C 400 901.8 450.2 952 512 952 C 573.8 952 624 901.8 624 840 L 840 840 C 844.4 840 848 836.4 848 832 L 848 800 C 848 782.3 833.7 768 816 768 z M 512 888 C 485.5 888 464 866.5 464 840 L 560 840 C 560 866.5 538.5 888 512 888 z M 304 768 L 304 428 C 304 372.4 325.6 320.2 364.9 280.9 C 404.19999999999993 241.59999999999997 456.4 220 512 220 C 567.6 220 619.8 241.6 659.1 280.9 C 698.4000000000001 320.19999999999993 720 372.4 720 428 L 720 768 L 304 768 z" stroke-linecap="round" />
+</g>
+</svg>

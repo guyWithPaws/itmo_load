@@ -1,0 +1,13 @@
+.standart-button-Eng {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.standart-button-Eng > button {
+    width: 100%;
+}
+
+.element-container {
+    height: 100%;
+}

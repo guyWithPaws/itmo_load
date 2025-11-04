@@ -1,0 +1,121 @@
+.add-engine-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.create-engine-header {
+    margin-top: 3rem;
+    width: 100%;
+    text-align: center;
+}
+
+.engineForm {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.inputsContainer {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    margin: 1rem auto;
+}
+
+
+.registerButton {
+    width: 60%;
+    padding: 10px;
+    border-radius: 5rem;
+}
+
+.registerButton {
+    display: block;
+    line-height: 40px;
+    font-family: sans-serif;
+    text-decoration: none;
+    color: #2b343c;
+    border: 2px solid #2b343c;
+    letter-spacing: 2px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    transition: all .35s;
+}
+
+.registerButton span {
+    position: relative;
+    z-index: 2;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.registerButton:after {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: rgb(255, 160, 122);
+    transition: all .35s;
+}
+
+.registerButton:hover {
+    color: #fff;
+}
+
+.registerButton:hover:after {
+    width: 100%;
+}
+
+.input {
+    color: white;
+    border: none;
+    border-bottom: 3px solid #ddd;
+    padding: 10px 0;
+    margin-bottom: .5rem;
+    font-size: 1.1rem;
+    outline: none;
+    transition: border-color 0.3s ease, transform 0.2s ease;
+    background-color: transparent;
+    width: 100%;
+}
+
+.input:focus {
+    border-color: rgb(255, 160, 122);
+    transform: translateY(-2px);
+}
+
+
+.adaptive_placeholder::placeholder {
+    color: #999;
+}
+
+.success-message, .error-message {
+    padding: 30px;
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    font-weight: bold;
+    border-radius: 2rem;
+}
+
+.error-message {
+    background-color: rgba(255, 0, 0, 0.55);
+}
+
+.success-message {
+    background-color: rgba(0, 128, 0, 0.55);
+}
+
+input:-webkit-autofill {
+    -webkit-box-shadow:0 0 0 50px #2b343c inset;
+    -webkit-text-fill-color: white;
+}

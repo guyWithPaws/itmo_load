@@ -1,0 +1,20 @@
+.stanks-redact {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.stanks-redact > .status {
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    text-align: center;
+}
+
+.stanks-redact > .status >.status-num {
+    color: rgb(255,160,122);
+    font-size: 24px;
+}

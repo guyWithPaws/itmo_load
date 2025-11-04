@@ -1,0 +1,26 @@
+:root {
+    --main-background-color: #0d0d0d;
+    --nav-bar-background-color: #272727;
+    --work-tree-back-color: #1a1a1a;
+    --text-color: #b6b5b7;
+    --hovered-text-color: #fffff2;
+    --hovered-button-color: #404040;
+    --primary-color: #f5947d;
+    --search-background: #3e3e3e;
+    --placeholder-text: #9ca3af;
+}
+
+.App, #root, body, html {
+    height: 100%;
+    overflow: hidden;
+}
+
+.App {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--main-background-color);
+}
+
+input[type="checkbox"] {
+    zoom: 1.5;
+  }

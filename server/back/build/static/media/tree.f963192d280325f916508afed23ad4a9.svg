@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1080" height="1080" viewBox="0 0 1080 1080" xml:space="preserve">
+<g transform="matrix(1 0 0 1 540 540)" id="15a5d658-80e0-40cb-bb68-dfd1dcb23f65"  >
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1; visibility: hidden;" vector-effect="non-scaling-stroke"  x="-540" y="-540" rx="0" ry="0" width="1080" height="1080" />
+</g>
+<g transform="matrix(1 0 0 1 540 540)" id="f493613f-afb5-4492-8190-8bb868491ec5"  >
+</g>
+<g transform="matrix(1.21 0 0 1.21 540 540)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: #f5947d; fill-rule: nonzero; opacity: 1;"  transform=" translate(-512, -512)" d="M 908 640 L 804 640 L 804 488 C 804 483.6 800.4 480 796 480 L 548 480 L 548 384 L 656 384 C 664.8 384 672 376.8 672 368 L 672 80 C 672 71.2 664.8 64 656 64 L 368 64 C 359.2 64 352 71.2 352 80 L 352 368 C 352 376.8 359.2 384 368 384 L 476 384 L 476 480 L 228 480 C 223.6 480 220 483.6 220 488 L 220 640 L 116 640 C 107.2 640 100 647.2 100 656 L 100 944 C 100 952.8 107.2 960 116 960 L 404 960 C 412.8 960 420 952.8 420 944 L 420 656 C 420 647.2 412.8 640 404 640 L 292 640 L 292 552 L 732 552 L 732 640 L 620 640 C 611.2 640 604 647.2 604 656 L 604 944 C 604 952.8 611.2 960 620 960 L 908 960 C 916.8 960 924 952.8 924 944 L 924 656 C 924 647.2 916.8 640 908 640 z M 344 716 L 344 884 L 176 884 L 176 716 L 344 716 z M 428 308 L 428 140 L 596 140 L 596 308 L 428 308 z M 848 884 L 680 884 L 680 716 L 848 716 L 848 884 z" stroke-linecap="round" />
+</g>
+</svg>

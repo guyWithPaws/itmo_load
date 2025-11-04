@@ -1,0 +1,58 @@
+.standart-button {
+    padding: 10px;
+    border-radius: 10px;
+    display: block;
+    line-height: 40px;
+    font-family: sans-serif;
+    text-decoration: none;
+    color: #ffffff;
+    border: 2px solid rgb(255, 160, 122);
+    letter-spacing: 2px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    transition: all .35s;
+    background-color: transparent;
+}
+
+.standart-button span {
+    position: relative;
+    z-index: 2;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+
+.standart-button:after {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: rgb(255, 160, 122);
+    transition: all .35s;
+}
+
+.standart-button:hover {
+    color: #000000;
+}
+
+.standart-button:hover:after {
+    width: 100%;
+}
+
+.engineForm {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.inputsContainer {
+    display: flex;
+    flex-direction: column;
+    margin: 1rem auto;
+}
